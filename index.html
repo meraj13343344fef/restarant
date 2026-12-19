@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="رستوران خوشمزه؛ سفارش آنلاین غذا با مواد تازه و کیفیت عالی">
+  <title>رستوران خوشمزه | سفارش آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">🍽️ سفارش آنلاین غذا | ارسال تازه و سریع</div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-icon">🍔</span><span>رستوران <b>خوشمزه</b><small>طعم خوب، حال خوب</small></span></a>
+    <nav class="main-nav">
+      <a href="#home">خانه</a><a href="#menu">منو</a><a href="#about">درباره ما</a><a href="#contact">تماس</a>
+    </nav>
+    <button class="cart-button" id="openCart">🛒 سبد خرید <span id="cartCount">۰</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">تازه، خوشمزه، دوست‌داشتنی</span>
+        <h1>غذای مورد علاقه‌ات<br><em>همین‌جاست!</em></h1>
+        <p>با مواد اولیه تازه و طعمی که فراموش نمی‌کنی، لحظه‌های خوشمزه بساز.</p>
+        <a class="primary-btn" href="#menu">دیدن منوی غذاها ←</a>
+        <div class="hero-points"><span>✓ مواد اولیه تازه</span><span>✓ آماده‌سازی باکیفیت</span><span>✓ سفارش آسان</span></div>
+      </div>
+      <div class="hero-art"><div class="hero-circle"></div><div class="hero-food">🍕</div><div class="floating-note">⭐ کیفیت و تازگی</div></div>
+    </section>
+
+    <section class="benefits">
+      <div><span>🥬</span><b>مواد تازه</b><small>انتخاب روزانه مواد اولیه</small></div>
+      <div><span>👨‍🍳</span><b>آشپزی حرفه‌ای</b><small>با دقت و سلیقه آماده می‌شود</small></div>
+      <div><span>🛵</span><b>ارسال سفارش</b><small>هماهنگی برای تحویل سفارش</small></div>
+      <div><span>💛</span><b>طعم دوست‌داشتنی</b><small>برای لحظه‌های خوب شما</small></div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading"><div><span class="eyebrow">انتخاب با شماست</span><h2>منوی خوشمزه ما</h2><p>غذای مورد علاقه‌ات را پیدا کن و به سبد خرید اضافه کن.</p></div></div>
+      <div class="menu-tools">
+        <input id="searchInput" type="search" placeholder="🔎 جست‌وجوی غذا..." aria-label="جست‌وجوی غذا">
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="همه">همه</button>
+          <button class="filter" data-category="پیتزا">🍕 پیتزا</button>
+          <button class="filter" data-category="برگر">🍔 برگر</button>
+          <button class="filter" data-category="سوخاری">🍗 سوخاری</button>
+          <button class="filter" data-category="نوشیدنی">🥤 نوشیدنی</button>
+        </div>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>غذایی با این مشخصات پیدا نشد.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-emoji">👨‍🍳</div>
+      <div><span class="eyebrow">داستان ما</span><h2>غذای خوب، با عشق آماده می‌شود.</h2><p>در رستوران خوشمزه تلاش می‌کنیم هر سفارش با مواد اولیه تازه، دقت و توجه آماده شود. هدف ما ساختن یک تجربه ساده و دلپذیر برای شماست.</p><a href="#menu" class="text-link">منوی ما را ببینید ←</a></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <span class="eyebrow">در ارتباط باشیم</span><h2>تماس با رستوران</h2>
+      <p>برای پرسش یا پیگیری سفارش با ما در ارتباط باشید.</p>
+      <div class="contact-cards"><div>☎️ <b>تلفن</b><span>۰۹۱۲۰۰۰۰۰۰۰</span></div><div>📍 <b>نشانی</b><span>آدرس رستوران خود را وارد کنید</span></div><div>🕒 <b>ساعات کاری</b><span>هر روز، ۱۲ تا ۲۳</span></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home">🍔 رستوران خوشمزه</a><p>با آرزوی لحظه‌هایی خوشمزه برای شما 💛</p><small>© تمامی حقوق این وب‌سایت محفوظ است.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید">
+    <div class="drawer-head"><h2>🛒 سبد خرید شما</h2><button class="icon-btn" id="closeCart" aria-label="بستن">✕</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="total-row"><span>مبلغ کل</span><strong id="cartTotal">۰ تومان</strong></div><button class="primary-btn full-btn" id="checkoutBtn">ادامه و ثبت سفارش</button><button class="continue-btn" id="continueShopping">ادامه خرید</button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-head"><h2 id="checkoutTitle">ثبت اطلاعات سفارش</h2><button class="icon-btn" id="closeModal">✕</button></div>
+    <form id="checkoutForm">
+      <label>نام و نام خانوادگی<input name="customer" required minlength="3" placeholder="نام شما"></label>
+      <label>شماره تماس<input name="phone" required inputmode="tel" pattern="[0-9۰-۹+ -]{8,15}" placeholder="شماره تماس"></label>
+      <label>آدرس کامل<textarea name="address" required minlength="8" rows="3" placeholder="نشانی محل تحویل"></textarea></label>
+      <label>روش پرداخت<select name="payment" required><option value="">انتخاب کنید</option><option>پرداخت هنگام تحویل</option><option>پرداخت آنلاین (در نسخه بعدی فعال می‌شود)</option></select></label>
+      <div class="checkout-total">مبلغ سفارش: <b id="checkoutTotal">۰ تومان</b></div>
+      <button class="primary-btn full-btn" type="submit">ثبت سفارش</button>
+      <p class="form-note">این نسخه نمایشی است؛ اطلاعات به سرور یا رستوران ارسال نمی‌شود.</p>
+    </form>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
